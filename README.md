@@ -5,6 +5,7 @@
 
 <p align="center">
   <a href="https://anumulaashokportfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-anumulaashokportfolio.netlify.app-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
+  <a href="https://github.com/Ashok-Raga"><img src="https://img.shields.io/badge/Work_GitHub-Ashok--Raga-181717?style=for-the-badge&logo=github&logoColor=white" alt="Work GitHub" /></a>
   <a href="https://www.linkedin.com/in/ashoksmart143/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:anumulaashok85@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=anumulaashok&label=PROFILE+VIEWS&color=0E7490&style=for-the-badge" alt="Profile Views" />
@@ -139,6 +140,7 @@ I believe the next generation of software is built around **goal-driven AI agent
   <h3>🤝 Let's Connect & Build</h3>
   <p>Open to discussions on backend architecture, agentic systems, distributed workflows, and SaaS engineering.</p>
   <a href="https://anumulaashokportfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit_My_Work-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
+  <a href="https://github.com/Ashok-Raga"><img src="https://img.shields.io/badge/Work_GitHub-Ashok--Raga-181717?style=for-the-badge&logo=github&logoColor=white" alt="Work GitHub" /></a>
   <a href="https://www.linkedin.com/in/ashoksmart143/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:anumulaashok85@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <br /><br />
