@@ -120,8 +120,6 @@ I believe the next generation of software is built around **goal-driven AI agent
 
 ## 📊 GitHub Analytics
 
-## 📊 GitHub Analytics
-
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anumulaashok&theme=tokyonight" width="100%" alt="GitHub Profile Summary" />
 </div>
